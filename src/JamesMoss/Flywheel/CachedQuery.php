@@ -75,6 +75,7 @@ class CachedQuery extends Query
     {
         $parts = array(
             $this->repo->getName(),
+            $this->repo->getDocumentClass(),
             serialize((array) $this->limit),
             serialize((array) $this->orderBy),
             serialize((array) $this->predicate),

@@ -55,6 +55,16 @@ class Repository
     }
 
     /**
+     * Returns the class used to instantiate documents in this repository.
+     *
+     * @return string The configured document class.
+     */
+    public function getDocumentClass()
+    {
+        return $this->documentClass;
+    }
+
+    /**
      * Returns the filesystem path of this repository.
      *
      * @return string The path where documents are stored.
